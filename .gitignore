@@ -1,0 +1,65 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Data, Logs, Projects, Exports, Local Model Caches (per AGENTS.md Rule #6)
+app/data/
+
+# Large Bundled Binaries (>100MB GitHub limit: ffmpeg.exe, ffprobe.exe, node.exe)
+bin/*.exe
+
+# Packaging / Build Artifacts
+build/
+dist/
+*.log
+
+# Remotion / Node.js Engine Artifacts
+engines/ricks-remotion-3d/node_modules/
+engines/ricks-remotion-3d/.remotion/
+engines/ricks-remotion-3d/out/
+engines/ricks-remotion-3d/dist/
+engines/ricks-remotion-3d/public/audio/*_vo*.wav
+engines/ricks-remotion-3d/public/audio/dynamic_vo*.wav
+engines/ricks-remotion-3d/src/data/dynamic_story*.json
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.bak
+~$*.docx
+
+# Local credentials and handoff checks
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+/_ban_giao_qa/
+
+# Local planning notes and design draft
+/.agents/
+/analysis_script.md
+/analysis_visual.md
+/character_spec.md
+/AI Video Studio*Phác thảo Giao diện Desktop*.html
+
+# Upstream showcases and workflows outside the Studio runtime
+/engines/stickman-video-director/.github/
+/engines/stickman-video-director/assets/readme/
+/engines/stickman-video-director/docs/superpowers/
+/engines/stickman-video-director/tests/
+/engines/stickman-video-director/skills/directing-stickman-videos/examples/
+/engines/stickman-video-director/skills/directing-stickman-videos/tests/
+/engines/stickman-video-director/skills/directing-stickman-videos/assets/a[678]/
+/engines/stickman-video-director/skills/directing-stickman-videos/assets/b[12345789]/
+/engines/stickman-video-director/skills/directing-stickman-videos/assets/style-previews/

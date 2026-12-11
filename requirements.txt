@@ -1,0 +1,28 @@
+# Desktop UI
+PySide6>=6.7.0
+
+# AI Providers
+google-genai>=1.0.0
+openai>=1.50.0
+
+# Media & Research
+yt-dlp>=2025.1.0
+auto-editor>=26.0.0
+Pillow>=10.4.0
+opencv-python>=4.10.0
+numpy>=1.26.0
+soundfile>=0.12.1
+
+# TTS (Vietnamese Offline + Free Online Fallback)
+vieneu
+edge-tts>=6.1.12
+
+# Subtitles (Word-level timestamps)
+faster-whisper>=1.0.0
+whisperx
+
+# HTTP & Utilities
+requests>=2.32.0
+
+# Packaging (only build .exe when explicitly requested)
+pyinstaller>=6.10.0

@@ -1,0 +1,755 @@
+{
+  "totalFrames": 1859,
+  "totalSec": 61.97,
+  "scenes": [
+    {
+      "id": "S01",
+      "startFrame": 0,
+      "endFrame": 154,
+      "voiceEndFrame": 142
+    },
+    {
+      "id": "S02",
+      "startFrame": 154,
+      "endFrame": 317,
+      "voiceEndFrame": 305
+    },
+    {
+      "id": "S03",
+      "startFrame": 317,
+      "endFrame": 494,
+      "voiceEndFrame": 482
+    },
+    {
+      "id": "S04",
+      "startFrame": 494,
+      "endFrame": 638,
+      "voiceEndFrame": 626
+    },
+    {
+      "id": "S05",
+      "startFrame": 638,
+      "endFrame": 802,
+      "voiceEndFrame": 790
+    },
+    {
+      "id": "S06",
+      "startFrame": 802,
+      "endFrame": 958,
+      "voiceEndFrame": 946
+    },
+    {
+      "id": "S07",
+      "startFrame": 958,
+      "endFrame": 1128,
+      "voiceEndFrame": 1116
+    },
+    {
+      "id": "S08",
+      "startFrame": 1128,
+      "endFrame": 1262,
+      "voiceEndFrame": 1250
+    },
+    {
+      "id": "S09",
+      "startFrame": 1262,
+      "endFrame": 1418,
+      "voiceEndFrame": 1406
+    },
+    {
+      "id": "S10",
+      "startFrame": 1418,
+      "endFrame": 1550,
+      "voiceEndFrame": 1538
+    },
+    {
+      "id": "S11",
+      "startFrame": 1550,
+      "endFrame": 1699,
+      "voiceEndFrame": 1687
+    },
+    {
+      "id": "S12",
+      "startFrame": 1699,
+      "endFrame": 1859,
+      "voiceEndFrame": 1841
+    }
+  ],
+  "captions": [
+    {
+      "text": "Ít ai",
+      "startFrame": 0,
+      "endFrame": 8
+    },
+    {
+      "text": "biết",
+      "startFrame": 8,
+      "endFrame": 20
+    },
+    {
+      "text": "Tết Nguyên",
+      "startFrame": 20,
+      "endFrame": 29
+    },
+    {
+      "text": "Đán nghĩa",
+      "startFrame": 29,
+      "endFrame": 40
+    },
+    {
+      "text": "là buổi",
+      "startFrame": 40,
+      "endFrame": 48
+    },
+    {
+      "text": "sáng đầu",
+      "startFrame": 48,
+      "endFrame": 59
+    },
+    {
+      "text": "tiên của",
+      "startFrame": 59,
+      "endFrame": 70
+    },
+    {
+      "text": "một năm",
+      "startFrame": 70,
+      "endFrame": 77
+    },
+    {
+      "text": "mới",
+      "startFrame": 77,
+      "endFrame": 85
+    },
+    {
+      "text": "khi vạn",
+      "startFrame": 85,
+      "endFrame": 105
+    },
+    {
+      "text": "vật bắt",
+      "startFrame": 105,
+      "endFrame": 117
+    },
+    {
+      "text": "đầu lại",
+      "startFrame": 117,
+      "endFrame": 125
+    },
+    {
+      "text": "từ đầu",
+      "startFrame": 125,
+      "endFrame": 142
+    },
+    {
+      "text": "Và hai",
+      "startFrame": 154,
+      "endFrame": 164
+    },
+    {
+      "text": "chiếc bánh",
+      "startFrame": 164,
+      "endFrame": 172
+    },
+    {
+      "text": "quen thuộc",
+      "startFrame": 172,
+      "endFrame": 188
+    },
+    {
+      "text": "trên mâm",
+      "startFrame": 188,
+      "endFrame": 198
+    },
+    {
+      "text": "cỗ hôm",
+      "startFrame": 198,
+      "endFrame": 209
+    },
+    {
+      "text": "nay lại",
+      "startFrame": 209,
+      "endFrame": 228
+    },
+    {
+      "text": "bắt nguồn",
+      "startFrame": 228,
+      "endFrame": 242
+    },
+    {
+      "text": "từ một",
+      "startFrame": 242,
+      "endFrame": 248
+    },
+    {
+      "text": "cuộc thi",
+      "startFrame": 248,
+      "endFrame": 259
+    },
+    {
+      "text": "cách đây",
+      "startFrame": 259,
+      "endFrame": 273
+    },
+    {
+      "text": "hàng ngàn",
+      "startFrame": 273,
+      "endFrame": 293
+    },
+    {
+      "text": "năm",
+      "startFrame": 293,
+      "endFrame": 305
+    },
+    {
+      "text": "Thời Vua",
+      "startFrame": 317,
+      "endFrame": 328
+    },
+    {
+      "text": "Hùng thứ",
+      "startFrame": 328,
+      "endFrame": 334
+    },
+    {
+      "text": "sáu",
+      "startFrame": 334,
+      "endFrame": 352
+    },
+    {
+      "text": "nhà vua",
+      "startFrame": 352,
+      "endFrame": 363
+    },
+    {
+      "text": "già muốn",
+      "startFrame": 363,
+      "endFrame": 372
+    },
+    {
+      "text": "tìm người",
+      "startFrame": 372,
+      "endFrame": 385
+    },
+    {
+      "text": "nối ngôi",
+      "startFrame": 385,
+      "endFrame": 403
+    },
+    {
+      "text": "liền ra",
+      "startFrame": 403,
+      "endFrame": 421
+    },
+    {
+      "text": "lệnh cho",
+      "startFrame": 421,
+      "endFrame": 429
+    },
+    {
+      "text": "các hoàng",
+      "startFrame": 429,
+      "endFrame": 440
+    },
+    {
+      "text": "tử dâng",
+      "startFrame": 440,
+      "endFrame": 455
+    },
+    {
+      "text": "lễ vật",
+      "startFrame": 455,
+      "endFrame": 466
+    },
+    {
+      "text": "quý nhất",
+      "startFrame": 466,
+      "endFrame": 482
+    },
+    {
+      "text": "Các hoàng",
+      "startFrame": 494,
+      "endFrame": 504
+    },
+    {
+      "text": "tử giàu",
+      "startFrame": 504,
+      "endFrame": 515
+    },
+    {
+      "text": "có lập",
+      "startFrame": 515,
+      "endFrame": 524
+    },
+    {
+      "text": "tức kéo",
+      "startFrame": 524,
+      "endFrame": 535
+    },
+    {
+      "text": "nhau lên",
+      "startFrame": 535,
+      "endFrame": 545
+    },
+    {
+      "text": "rừng săn",
+      "startFrame": 545,
+      "endFrame": 557
+    },
+    {
+      "text": "thú quý",
+      "startFrame": 557,
+      "endFrame": 570
+    },
+    {
+      "text": "xuống biển",
+      "startFrame": 570,
+      "endFrame": 593
+    },
+    {
+      "text": "mò ngọc",
+      "startFrame": 593,
+      "endFrame": 604
+    },
+    {
+      "text": "trai lấp",
+      "startFrame": 604,
+      "endFrame": 614
+    },
+    {
+      "text": "lánh",
+      "startFrame": 614,
+      "endFrame": 626
+    },
+    {
+      "text": "Riêng Lang",
+      "startFrame": 638,
+      "endFrame": 655
+    },
+    {
+      "text": "Liêu nghèo",
+      "startFrame": 655,
+      "endFrame": 669
+    },
+    {
+      "text": "khó",
+      "startFrame": 669,
+      "endFrame": 688
+    },
+    {
+      "text": "sống giản",
+      "startFrame": 688,
+      "endFrame": 699
+    },
+    {
+      "text": "dị cùng",
+      "startFrame": 699,
+      "endFrame": 709
+    },
+    {
+      "text": "nông dân",
+      "startFrame": 709,
+      "endFrame": 730
+    },
+    {
+      "text": "trong nhà",
+      "startFrame": 730,
+      "endFrame": 738
+    },
+    {
+      "text": "chỉ có",
+      "startFrame": 738,
+      "endFrame": 747
+    },
+    {
+      "text": "những hạt",
+      "startFrame": 747,
+      "endFrame": 756
+    },
+    {
+      "text": "gạo nếp",
+      "startFrame": 756,
+      "endFrame": 772
+    },
+    {
+      "text": "trắng ngần",
+      "startFrame": 772,
+      "endFrame": 790
+    },
+    {
+      "text": "Đêm đó",
+      "startFrame": 802,
+      "endFrame": 818
+    },
+    {
+      "text": "chàng mơ",
+      "startFrame": 818,
+      "endFrame": 829
+    },
+    {
+      "text": "thấy một",
+      "startFrame": 829,
+      "endFrame": 837
+    },
+    {
+      "text": "vị thần",
+      "startFrame": 837,
+      "endFrame": 852
+    },
+    {
+      "text": "hiện ra",
+      "startFrame": 852,
+      "endFrame": 865
+    },
+    {
+      "text": "mách bảo",
+      "startFrame": 865,
+      "endFrame": 878
+    },
+    {
+      "text": "trong trời",
+      "startFrame": 878,
+      "endFrame": 893
+    },
+    {
+      "text": "đất",
+      "startFrame": 893,
+      "endFrame": 907
+    },
+    {
+      "text": "không gì",
+      "startFrame": 907,
+      "endFrame": 917
+    },
+    {
+      "text": "quý bằng",
+      "startFrame": 917,
+      "endFrame": 928
+    },
+    {
+      "text": "hạt gạo",
+      "startFrame": 928,
+      "endFrame": 946
+    },
+    {
+      "text": "Tỉnh dậy",
+      "startFrame": 958,
+      "endFrame": 979
+    },
+    {
+      "text": "Lang Liêu",
+      "startFrame": 979,
+      "endFrame": 992
+    },
+    {
+      "text": "lấy lá",
+      "startFrame": 992,
+      "endFrame": 1001
+    },
+    {
+      "text": "dong gói",
+      "startFrame": 1001,
+      "endFrame": 1013
+    },
+    {
+      "text": "gạo nếp",
+      "startFrame": 1013,
+      "endFrame": 1027
+    },
+    {
+      "text": "đậu xanh",
+      "startFrame": 1027,
+      "endFrame": 1041
+    },
+    {
+      "text": "thịt heo",
+      "startFrame": 1041,
+      "endFrame": 1063
+    },
+    {
+      "text": "thành bánh",
+      "startFrame": 1063,
+      "endFrame": 1073
+    },
+    {
+      "text": "chưng vuông",
+      "startFrame": 1073,
+      "endFrame": 1087
+    },
+    {
+      "text": "tượng trưng",
+      "startFrame": 1087,
+      "endFrame": 1101
+    },
+    {
+      "text": "cho Đất",
+      "startFrame": 1101,
+      "endFrame": 1116
+    },
+    {
+      "text": "Rồi chàng",
+      "startFrame": 1128,
+      "endFrame": 1143
+    },
+    {
+      "text": "giã nhuyễn",
+      "startFrame": 1143,
+      "endFrame": 1152
+    },
+    {
+      "text": "xôi nếp",
+      "startFrame": 1152,
+      "endFrame": 1171
+    },
+    {
+      "text": "nặn thành",
+      "startFrame": 1171,
+      "endFrame": 1183
+    },
+    {
+      "text": "bánh giầy",
+      "startFrame": 1183,
+      "endFrame": 1198
+    },
+    {
+      "text": "tròn trịa",
+      "startFrame": 1198,
+      "endFrame": 1219
+    },
+    {
+      "text": "tượng trưng",
+      "startFrame": 1219,
+      "endFrame": 1231
+    },
+    {
+      "text": "cho Trời",
+      "startFrame": 1231,
+      "endFrame": 1250
+    },
+    {
+      "text": "Ngày dâng",
+      "startFrame": 1262,
+      "endFrame": 1276
+    },
+    {
+      "text": "lễ",
+      "startFrame": 1276,
+      "endFrame": 1293
+    },
+    {
+      "text": "giữa trăm",
+      "startFrame": 1293,
+      "endFrame": 1303
+    },
+    {
+      "text": "mâm cao",
+      "startFrame": 1303,
+      "endFrame": 1313
+    },
+    {
+      "text": "cỗ đầy",
+      "startFrame": 1313,
+      "endFrame": 1337
+    },
+    {
+      "text": "hai chiếc",
+      "startFrame": 1337,
+      "endFrame": 1346
+    },
+    {
+      "text": "bánh mộc",
+      "startFrame": 1346,
+      "endFrame": 1355
+    },
+    {
+      "text": "mạc lại",
+      "startFrame": 1355,
+      "endFrame": 1367
+    },
+    {
+      "text": "khiến nhà",
+      "startFrame": 1367,
+      "endFrame": 1379
+    },
+    {
+      "text": "vua xúc",
+      "startFrame": 1379,
+      "endFrame": 1391
+    },
+    {
+      "text": "động nhất",
+      "startFrame": 1391,
+      "endFrame": 1406
+    },
+    {
+      "text": "Lang Liêu",
+      "startFrame": 1418,
+      "endFrame": 1434
+    },
+    {
+      "text": "được truyền",
+      "startFrame": 1434,
+      "endFrame": 1447
+    },
+    {
+      "text": "ngôi",
+      "startFrame": 1447,
+      "endFrame": 1454
+    },
+    {
+      "text": "và tục",
+      "startFrame": 1454,
+      "endFrame": 1471
+    },
+    {
+      "text": "gói bánh",
+      "startFrame": 1471,
+      "endFrame": 1481
+    },
+    {
+      "text": "chưng bánh",
+      "startFrame": 1481,
+      "endFrame": 1493
+    },
+    {
+      "text": "giầy ngày",
+      "startFrame": 1493,
+      "endFrame": 1505
+    },
+    {
+      "text": "Tết ra",
+      "startFrame": 1505,
+      "endFrame": 1518
+    },
+    {
+      "text": "đời từ",
+      "startFrame": 1518,
+      "endFrame": 1526
+    },
+    {
+      "text": "đó",
+      "startFrame": 1526,
+      "endFrame": 1538
+    },
+    {
+      "text": "Hàng ngàn",
+      "startFrame": 1550,
+      "endFrame": 1563
+    },
+    {
+      "text": "năm trôi",
+      "startFrame": 1563,
+      "endFrame": 1575
+    },
+    {
+      "text": "qua",
+      "startFrame": 1575,
+      "endFrame": 1593
+    },
+    {
+      "text": "cứ Tết",
+      "startFrame": 1593,
+      "endFrame": 1601
+    },
+    {
+      "text": "đến là",
+      "startFrame": 1601,
+      "endFrame": 1610
+    },
+    {
+      "text": "phố phường",
+      "startFrame": 1610,
+      "endFrame": 1624
+    },
+    {
+      "text": "lại rực",
+      "startFrame": 1624,
+      "endFrame": 1635
+    },
+    {
+      "text": "rỡ đèn",
+      "startFrame": 1635,
+      "endFrame": 1647
+    },
+    {
+      "text": "lồng đỏ",
+      "startFrame": 1647,
+      "endFrame": 1660
+    },
+    {
+      "text": "và hoa",
+      "startFrame": 1660,
+      "endFrame": 1671
+    },
+    {
+      "text": "mai vàng",
+      "startFrame": 1671,
+      "endFrame": 1687
+    },
+    {
+      "text": "Để mỗi",
+      "startFrame": 1699,
+      "endFrame": 1710
+    },
+    {
+      "text": "sáng mùng",
+      "startFrame": 1710,
+      "endFrame": 1720
+    },
+    {
+      "text": "Một",
+      "startFrame": 1720,
+      "endFrame": 1725
+    },
+    {
+      "text": "cả gia",
+      "startFrame": 1725,
+      "endFrame": 1738
+    },
+    {
+      "text": "đình lại",
+      "startFrame": 1738,
+      "endFrame": 1748
+    },
+    {
+      "text": "sum vầy",
+      "startFrame": 1748,
+      "endFrame": 1763
+    },
+    {
+      "text": "bên mâm",
+      "startFrame": 1763,
+      "endFrame": 1773
+    },
+    {
+      "text": "cơm ấm",
+      "startFrame": 1773,
+      "endFrame": 1784
+    },
+    {
+      "text": "áp",
+      "startFrame": 1784,
+      "endFrame": 1790
+    },
+    {
+      "text": "cùng nhau",
+      "startFrame": 1790,
+      "endFrame": 1807
+    },
+    {
+      "text": "đón một",
+      "startFrame": 1807,
+      "endFrame": 1816
+    },
+    {
+      "text": "khởi đầu",
+      "startFrame": 1816,
+      "endFrame": 1825
+    },
+    {
+      "text": "mới",
+      "startFrame": 1825,
+      "endFrame": 1841
+    }
+  ]
+}
